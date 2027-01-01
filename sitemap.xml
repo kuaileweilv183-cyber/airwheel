@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://kuaileweilv183-cyber.github.io/airwheel/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -18,5 +18,20 @@
       <image:loc>https://kuaileweilv183-cyber.github.io/airwheel/assets/sq3s.png</image:loc>
       <image:title>Airwheel SQ3S kids ride-on suitcase</image:title>
     </image:image>
+  </url>
+  <url>
+    <loc>https://kuaileweilv183-cyber.github.io/airwheel/models/se3sx.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <image:image><image:loc>https://kuaileweilv183-cyber.github.io/airwheel/assets/SE3SX.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://kuaileweilv183-cyber.github.io/airwheel/models/se3sxd.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <image:image><image:loc>https://kuaileweilv183-cyber.github.io/airwheel/assets/SE3SXD.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://kuaileweilv183-cyber.github.io/airwheel/models/se3sl-plus.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <image:image><image:loc>https://kuaileweilv183-cyber.github.io/airwheel/assets/SE3SLplus.jpg</image:loc></image:image>
   </url>
 </urlset>
