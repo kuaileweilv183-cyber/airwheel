@@ -14,7 +14,7 @@
     var values = current.searchParams.getAll(key);
     return values.length === 1 && values[0] === campaign[key];
   })) return;
-  var pages = ["", "index.html", "faq.html", "privacy.html", "models/se3sx.html", "models/se3sxd.html",
+  var pages = ["", "index.html", "faq.html", "buying-guide.html", "privacy.html", "models/se3sx.html", "models/se3sxd.html",
     "models/se3sl-plus.html", "models/se3sl.html", "models/se3s.html", "models/se3minit.html",
     "models/se3t.html", "models/sq3s.html", "models/sq3.html"];
   var allowed = new Set(pages.map(function (page) { return new URL(page, base).pathname; }));

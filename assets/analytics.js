@@ -17,6 +17,7 @@
     "": ["Airwheel Smart Rideable Luggage", "general"],
     "index.html": ["Airwheel Smart Rideable Luggage", "general"],
     "faq.html": ["Airwheel Rideable Luggage FAQ", "general"],
+    "buying-guide.html": ["Airwheel Suitcase Buying Guide", "general"],
     "privacy.html": ["Airwheel Analytics Privacy Notice", "general"],
     "models/se3sx.html": ["Airwheel SE3SX Smart Rideable Suitcase", "se3sx"],
     "models/se3sxd.html": ["Airwheel SE3SXD Smart Rideable Suitcase", "se3sxd"],
