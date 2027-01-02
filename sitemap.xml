@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://kuaileweilv183-cyber.github.io/airwheel/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -21,17 +21,51 @@
   </url>
   <url>
     <loc>https://kuaileweilv183-cyber.github.io/airwheel/models/se3sx.html</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <image:image><image:loc>https://kuaileweilv183-cyber.github.io/airwheel/assets/SE3SX.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://kuaileweilv183-cyber.github.io/airwheel/models/se3sxd.html</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <image:image><image:loc>https://kuaileweilv183-cyber.github.io/airwheel/assets/SE3SXD.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://kuaileweilv183-cyber.github.io/airwheel/models/se3sl-plus.html</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <image:image><image:loc>https://kuaileweilv183-cyber.github.io/airwheel/assets/SE3SLplus.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://kuaileweilv183-cyber.github.io/airwheel/models/se3sl.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <image:image><image:loc>https://kuaileweilv183-cyber.github.io/airwheel/assets/SE3SL.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://kuaileweilv183-cyber.github.io/airwheel/models/se3s.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <image:image><image:loc>https://kuaileweilv183-cyber.github.io/airwheel/assets/SE3S.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://kuaileweilv183-cyber.github.io/airwheel/models/se3minit.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <image:image><image:loc>https://kuaileweilv183-cyber.github.io/airwheel/assets/SE3MiniT.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://kuaileweilv183-cyber.github.io/airwheel/models/se3t.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <image:image><image:loc>https://kuaileweilv183-cyber.github.io/airwheel/assets/SE3T.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://kuaileweilv183-cyber.github.io/airwheel/models/sq3s.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <image:image><image:loc>https://kuaileweilv183-cyber.github.io/airwheel/assets/SQ3S.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://kuaileweilv183-cyber.github.io/airwheel/models/sq3.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <image:image><image:loc>https://kuaileweilv183-cyber.github.io/airwheel/assets/SQ3.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://kuaileweilv183-cyber.github.io/airwheel/faq.html</loc>
+    <lastmod>2027-01-02</lastmod>
   </url>
 </urlset>
